@@ -163,7 +163,6 @@ ai_voice_agent/
     ├── mongo_examples.md
     ├── langsmith_setup.md
     ├── test_results.md
-    ├── demo_script.md
     └── submission_checklist.md
 ```
 
@@ -268,5 +267,4 @@ Expected UI: 6 tabs — **Dashboard** (10 bookings, 3 technicians, 4 waiting-lis
 - [Test Results (8 Cases + Live Groq Suite)](docs/test_results.md)
 - [10 Bilingual JSONL Samples](data/training_samples.jsonl)
 - [LangSmith Setup & Verified Traces](docs/langsmith_setup.md)
-- [3-Minute Demo Script](docs/demo_script.md)
 - [Submission Checklist](docs/submission_checklist.md)

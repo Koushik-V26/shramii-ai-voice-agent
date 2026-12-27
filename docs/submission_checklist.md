@@ -16,7 +16,6 @@ Audit status as of final documentation review. No item is marked "completed and 
 - [x] **LangSmith genuine failed trace** — `shramii-voice-call-TRACE-FAILURE-01` (deliberate test-only `RuntimeError`) visually verified in project `shramii-ai-voice-agent` ([docs/langsmith_setup.md](langsmith_setup.md)).
 - [x] **`.env.example` & clean secrets policy** — Placeholders only in [.env.example](../.env.example); `.env` excluded in [.gitignore](../.gitignore).
 - [x] **Automated tests & live Groq integration** — Locally verified `19/19 pytest`, `10/10 test_live_graph_groq.py` (`openai/gpt-oss-120b`, `method="json_schema"`), and duplicate-slot guard.
-- [x] **3-minute demo script** — Prepared with timestamps, commands, and talking points ([docs/demo_script.md](demo_script.md)).
 
 ---
 
@@ -32,5 +31,5 @@ Audit status as of final documentation review. No item is marked "completed and 
 ## C. Pending Manual Submission Steps
 
 - [ ] **Code repository push** — Push clean `ai_voice_agent` repository to GitHub (or zip archive per assignment instructions) without `.env` or local DB artifacts.
-- [ ] **Record 3-minute demo video** — Follow [docs/demo_script.md](demo_script.md) (show Streamlit, scheduling, and both LangSmith traces).
+- [ ] **Record 3-minute demo video** — Show Streamlit UI, technician scheduling, and both LangSmith traces.
 - [ ] **Submit assignment links** — Share repository URL, demo video link, and (if requested) screenshots of the two LangSmith traces and `verify_databases.py --strict` output.
