@@ -1,0 +1,10 @@
+[project]
+name = "shramii-ai-voice-agent"
+version = "1.0.0"
+description = "AI Voice Agent simulation for SHRamii AI/ML Intern Assignment"
+requires-python = ">=3.11,<3.13"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"

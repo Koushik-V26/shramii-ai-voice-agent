@@ -1,0 +1,47 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+*.env.local
+*.pem
+*.key
+
+# Python environments, caches & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Log files & temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Local fallback & generated database files
+data/local_shramii.db
+data/local_shramii.db-journal
+data/local_mongo_logs.json
+data/test_cases_runner.db
+data/test_cases_mongo.json
+data/verify_fallback.db
+data/verify_mongo_fallback.json
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

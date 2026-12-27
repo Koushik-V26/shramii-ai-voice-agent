@@ -1,0 +1,65 @@
+{
+  "example_document": {
+    "call_id": "CALL-DEMO-006",
+    "visit_id": "VIS-05",
+    "customer_id": "CUST-05",
+    "customer_name": "Neha Kapoor",
+    "dtmf_key": "1",
+    "customer_reply": "There is a burning smell coming from my washing machine!",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello Neha Kapoor, this is SHRamii Home Appliance Care calling to confirm your Washing Machine visit tomorrow (11:00-13:00). Press 1 to Confirm, 2 to Cancel, or 3 to Reschedule.",
+        "channel": "voice"
+      },
+      {
+        "speaker": "customer",
+        "text": "Pressed 1 | There is a burning smell coming from my washing machine!",
+        "channel": "text"
+      },
+      {
+        "speaker": "agent",
+        "text": "Safety Alert: Please switch off the appliance main power immediately. Escalating to human review right away.",
+        "channel": "voice"
+      }
+    ],
+    "extracted_json": {
+      "language_detected": "en",
+      "appliance": "washing machine",
+      "problem": "burning smell",
+      "landmark": null,
+      "preferred_time_slot": null,
+      "time_slot_is_vague": false,
+      "availability_conflict": false,
+      "do_not_call": false,
+      "urgency": "critical",
+      "urgency_keywords": ["burning smell"],
+      "missing_fields": ["landmark", "preferred_time_slot"],
+      "notes": "Safety hazard reported; power-off advice required."
+    },
+    "rag_result": null,
+    "decision_log": {
+      "action": "ESCALATE_HUMAN",
+      "assigned_technician_id": null,
+      "assigned_technician_name": null,
+      "assigned_slot_date": null,
+      "assigned_slot_time": null,
+      "backfilled_customer_id": null,
+      "backfilled_customer_name": null,
+      "duplicate_slot_prevented": false,
+      "requires_human_review": true,
+      "human_review_reason": "Critical safety hazard detected (burning smell).",
+      "reason": "Escalated immediately due to critical safety hazard (burning smell)."
+    },
+    "human_handoff": {
+      "required": true,
+      "ticket_id": "HR-CALL-DEMO-006",
+      "priority": "critical",
+      "reason": "Critical safety hazard detected (burning smell).",
+      "status": "open"
+    },
+    "created_at": "2026-12-27T05:45:00+00:00",
+    "updated_at": "2026-12-27T05:45:00+00:00"
+  },
+  "find_human_review_query": "db.call_logs.find({ 'human_handoff.required': true }).sort({ updated_at: -1 })"
+}
